@@ -1,0 +1,22 @@
+{
+  "classes": 66,
+  "combined_test_images": 4474,
+  "combined_top1": 0.8218596334376397,
+  "combined_top5": 0.9765310683951721,
+  "combined_macro_f1": 0.7181711792945862,
+  "original_test_images": 2474,
+  "original_top1_before": 0.7449474535165723,
+  "original_top1_after": 0.7445432497978981,
+  "new_test_images": 2000,
+  "new_top1": 0.9175,
+  "new_class_recall": {
+    "hamburger": 0.948,
+    "club-sandwich": 0.964,
+    "chicken-curry": 0.908,
+    "samosa": 0.888,
+    "sushi": 0.884,
+    "ramen": 0.912,
+    "tacos": 0.908,
+    "dumplings": 0.928
+  }
+}

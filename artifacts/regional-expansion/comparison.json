@@ -1,0 +1,116 @@
+{
+  "food101-expansion": {
+    "additional_burger_test": {
+      "photos": 33,
+      "top1": 0.9090909090909091
+    },
+    "food101_burger_test": {
+      "photos": 250,
+      "top1": 0.948
+    },
+    "original_58_top1": 0.7445432497978981,
+    "existing_food_recall": {
+      "milk": {
+        "correct": 14,
+        "photos": 18
+      },
+      "salad-leaf-salad-green": {
+        "correct": 51,
+        "photos": 58
+      },
+      "mixed-salad-chopped-without-sauce": {
+        "correct": 12,
+        "photos": 19
+      }
+    }
+  },
+  "regional-expansion": {
+    "additional_burger_test": {
+      "photos": 33,
+      "top1": 1.0
+    },
+    "food101_burger_test": {
+      "photos": 250,
+      "top1": 0.912
+    },
+    "original_58_top1": 0.738480194017785,
+    "existing_food_recall": {
+      "milk": {
+        "correct": 10,
+        "photos": 18
+      },
+      "salad-leaf-salad-green": {
+        "correct": 54,
+        "photos": 58
+      },
+      "mixed-salad-chopped-without-sauce": {
+        "correct": 9,
+        "photos": 19
+      }
+    },
+    "combined_test": {
+      "top1": 0.8423362592842674,
+      "top5": 0.9741728561782579,
+      "macro_f1": 0.7512387633323669,
+      "images": 5924
+    },
+    "new_class_recall": {
+      "masala-dosa": {
+        "correct": 27,
+        "photos": 28
+      },
+      "idli": {
+        "correct": 28,
+        "photos": 30
+      },
+      "butter-naan": {
+        "correct": 27,
+        "photos": 31
+      },
+      "chapati": {
+        "correct": 23,
+        "photos": 33
+      },
+      "dal-makhani": {
+        "correct": 29,
+        "photos": 30
+      },
+      "kadai-paneer": {
+        "correct": 30,
+        "photos": 34
+      },
+      "pav-bhaji": {
+        "correct": 29,
+        "photos": 31
+      },
+      "jalebi": {
+        "correct": 28,
+        "photos": 29
+      },
+      "kulfi": {
+        "correct": 18,
+        "photos": 22
+      },
+      "baked-potato": {
+        "correct": 146,
+        "photos": 149
+      },
+      "fish-and-chips": {
+        "correct": 239,
+        "photos": 250
+      },
+      "bread-pudding": {
+        "correct": 215,
+        "photos": 250
+      },
+      "greek-salad": {
+        "correct": 227,
+        "photos": 250
+      },
+      "cheesecake": {
+        "correct": 217,
+        "photos": 250
+      }
+    }
+  }
+}
