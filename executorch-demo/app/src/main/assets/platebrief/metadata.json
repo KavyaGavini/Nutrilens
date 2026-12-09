@@ -1,0 +1,24 @@
+{
+  "runtime": "1.5.1",
+  "input_shape": [
+    1,
+    3,
+    224,
+    224
+  ],
+  "input_format": "sRGB image decoded and EXIF-transposed, RGB float32 CHW, resized to 224x224",
+  "mean": [
+    0.485,
+    0.456,
+    0.406
+  ],
+  "std": [
+    0.229,
+    0.224,
+    0.225
+  ],
+  "classes": 86,
+  "pte_bytes": 49262472,
+  "max_abs_logit_difference": 0.00040030479431152344,
+  "mac_median_inference_ms": 14.59854154381901
+}

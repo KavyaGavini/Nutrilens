@@ -1,0 +1,58 @@
+{
+  "class_count": 86,
+  "test_images": 6764,
+  "top1": 0.8370786516853933,
+  "top5": 0.9750147841513898,
+  "macro_f1": 0.7597500085830688,
+  "existing_top1_before": 0.8472316002700878,
+  "existing_top1_after": 0.8367656988521269,
+  "new_top1": 0.8392857142857143,
+  "new_class_recall": {
+    "chole-bhature": {
+      "correct": 33,
+      "total": 38
+    },
+    "dhokla": {
+      "correct": 24,
+      "total": 25
+    },
+    "pakode": {
+      "correct": 26,
+      "total": 27
+    },
+    "carrot-cake": {
+      "correct": 215,
+      "total": 250
+    },
+    "pancakes": {
+      "correct": 221,
+      "total": 250
+    },
+    "omelette": {
+      "correct": 186,
+      "total": 250
+    }
+  },
+  "existing_focus": {
+    "milk": {
+      "old_correct": 10,
+      "new_correct": 12,
+      "total": 18
+    },
+    "hamburger": {
+      "old_correct": 261,
+      "new_correct": 258,
+      "total": 283
+    },
+    "masala-dosa": {
+      "old_correct": 27,
+      "new_correct": 28,
+      "total": 28
+    },
+    "pizza": {
+      "old_correct": 36,
+      "new_correct": 36,
+      "total": 39
+    }
+  }
+}

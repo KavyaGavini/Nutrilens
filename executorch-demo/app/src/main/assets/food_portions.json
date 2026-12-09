@@ -1,0 +1,27 @@
+{
+  "masala-dosa": {
+    "grams": 210,
+    "unit": "dosa",
+    "source": "Indian Nutrient Databank, Masala dosa (ASC146)"
+  },
+  "dhokla": {
+    "grams": 40,
+    "unit": "piece",
+    "source": "Indian Nutrient Databank, Dhokla (ASC474)"
+  },
+  "samosa": {
+    "grams": 35,
+    "unit": "samosa",
+    "source": "UK Food Portion Sizes Photographic Atlas, G13E (35 g samosa example)"
+  },
+  "idli": {
+    "grams": 25,
+    "unit": "idli",
+    "source": "Indian Nutrient Databank, Idli (ASC144)"
+  },
+  "chapati": {
+    "grams": 36,
+    "unit": "chapati",
+    "source": "Indian Nutrient Databank, Chapati/Roti (ASC096)"
+  }
+}
