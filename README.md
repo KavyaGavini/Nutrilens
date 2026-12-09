@@ -1,10 +1,10 @@
-# PlateBrief
+# NutriLens
 
-Open this folder in VS Code. PlateBrief recognizes a food photo inside the existing ExecuTorch Android demo. The app asks the user to confirm the label and enter a serving weight. Kotlin computes the estimate from the local nutrition catalog and passes the confirmed details to Llama for follow-up chat.
+NutriLens is an Android nutrition assistant. It uses an on-device ExecuTorch classifier to rank five food suggestions from a photograph. After the user confirms the dish and serving weight, the app estimates nutrition from its local catalogue.
 
 ## Dataset and evaluation
 
-The [MyFoodRepo Food Recognition Benchmark 2022](https://www.aicrowd.com/challenges/food-recognition-benchmark-2022) provides photographs contributed by users. The [publisher's rules](https://www.aicrowd.com/challenges/food-recognition-benchmark-2022/challenge_rules) list CC BY 4.0 for the data. PlateBrief uses the Kaggle v2.0 mirror registered in `data/sources.toml` and caches the archive locally. The pipeline reads photos directly from that archive.
+The [MyFoodRepo Food Recognition Benchmark 2022](https://www.aicrowd.com/challenges/food-recognition-benchmark-2022) provides photographs contributed by users. The [publisher's rules](https://www.aicrowd.com/challenges/food-recognition-benchmark-2022/challenge_rules) list CC BY 4.0 for the data. NutriLens uses the Kaggle v2.0 mirror and caches the archive locally. The pipeline reads photos directly from that archive.
 
 The manifest retains photos where the annotations agree on one dish, groups closely related labels such as pizza toppings, and filters low-support labels. A coarse thumbnail fingerprint groups duplicates before splitting and drops groups with conflicting labels. It does not cover strongly edited variants, mixed plates, or independent phone-photo field performance. The held-out fold contains 2,474 photographs from the same source. The publisher's unlabelled test fold is excluded.
 
